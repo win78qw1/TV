@@ -1,16 +1,15 @@
 {
     "cache_time": 9200,
-    "api_site":
+    "api_site": {
         "api_1": {
-            "name": "AV-155资源",
-            "api": "https://155api.com/api.php/provide/vod",
-            "detail": "https://155api.com"
-        },
-         {
-        "api_2": {
             "name": "TV-1080资源",
             "api": "https://api.1080zyku.com/inc/api_mac10.php",
             "detail": "https://api.1080zyku.com"
+        },
+        "api_2": {
+            "name": "AV-155资源",
+            "api": "https://155api.com/api.php/provide/vod",
+            "detail": "https://155api.com"
         },
         "api_3": {
             "name": "TV-360资源",
@@ -395,6 +394,10 @@
         "senlinziyuan": {
             "api": "https://slapibf.com/api.php/provide/vod",
             "name": "森林资源"
+        },
+        "aiduanjucc": {
+            "api": "https://www.aiduanju.cc/",
+            "name": "爱短剧.cc"
         },
         "huaweiba": {
             "api": "https://huawei8.live/api.php/provide/vod",
